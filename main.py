@@ -9,10 +9,13 @@ import os
 # so the premise is the universal 2 a.m. fridge raid, witnessed by the
 # clock: shredded cheese straight from the bag in the fridge light at
 # 2:47, then mercy at 7:00 with a healthy-choice kicker.
+# v2: "standing in the fridge light" is the visual everyone recognises,
+# "straight from the bag" names the crime, and a real em dash replaces
+# the hyphen so the mercy kicker lands as its own beat.
 LINE = (
-    "I saw you at 2:47 a.m. eating shredded cheese from the bag in the "
-    "fridge light, so at 7:00 I kept my beep to myself - one of us had "
-    "to make a healthy choice."
+    "I saw you at 2:47 a.m. eating shredded cheese straight from the bag, "
+    "standing in the fridge light, so at 7:00 I kept my beep to myself — "
+    "one of us had to make a healthy choice."
 )
 
 
