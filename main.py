@@ -16,9 +16,14 @@ import os
 # laugh and the quotable image; trimming "straight/standing" keeps every
 # beat — witness, crime, raccoon, fridge light, withheld beep, mercy
 # kicker — at 172 chars, under the 200 cap.
+# v4 (fixer round, reviewer NO-GO P(top10) ~25%, duel elite 1-4):
+# "hit my own snooze" gives the concrete clock detail criterion 4 asks
+# for and makes "healthy choice" read as the clock choosing rest;
+# 2:47 -> 2:53 because a rival already owns a 2:47 a.m. midnight-eating
+# premise ("cold spaghetti in your underwear at 2:47 a.m., Marcus").
 LINE = (
-    "I saw you at 2:47 a.m. eating shredded cheese from the bag like a "
-    "raccoon in the fridge light, so at 7:00 I kept my beep to myself — "
+    "At 2:53 a.m. you were eating shredded cheese from the bag like a "
+    "raccoon in the fridge light, so at 7:00 I hit my own snooze — "
     "one of us had to make a healthy choice."
 )
 
