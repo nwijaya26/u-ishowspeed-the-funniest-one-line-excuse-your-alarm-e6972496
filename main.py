@@ -21,10 +21,15 @@ import os
 # for and makes "healthy choice" read as the clock choosing rest;
 # 2:47 -> 2:53 because a rival already owns a 2:47 a.m. midnight-eating
 # premise ("cold spaghetti in your underwear at 2:47 a.m., Marcus").
+# v5 (fixer round 2, reviewer NO-GO P(top10) ~22%, duel elite 1-4):
+# "hit my own snooze" is saturated (14 field entries), so the punch moves
+# to a raccoon callback — "given the raccoon a commute" (commute/raccoon/
+# fridge all 0 hits) — attacking C2/C3 where the duels were lost, while
+# "let 7:00 pass in silence" keeps a concrete clock action for C4.
 LINE = (
     "At 2:53 a.m. you were eating shredded cheese from the bag like a "
-    "raccoon in the fridge light, so at 7:00 I hit my own snooze — "
-    "one of us had to make a healthy choice."
+    "raccoon in the fridge light, so I let 7:00 pass in silence — "
+    "waking you would've just given the raccoon a commute."
 )
 
 
