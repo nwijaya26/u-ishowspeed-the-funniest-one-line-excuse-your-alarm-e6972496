@@ -12,9 +12,13 @@ import os
 # v2: "standing in the fridge light" is the visual everyone recognises,
 # "straight from the bag" names the crime, and a real em dash replaces
 # the hyphen so the mercy kicker lands as its own beat.
+# v3 (final): "like a raccoon" (0 hits in the field) is the first-read
+# laugh and the quotable image; trimming "straight/standing" keeps every
+# beat — witness, crime, raccoon, fridge light, withheld beep, mercy
+# kicker — at 172 chars, under the 200 cap.
 LINE = (
-    "I saw you at 2:47 a.m. eating shredded cheese straight from the bag, "
-    "standing in the fridge light, so at 7:00 I kept my beep to myself — "
+    "I saw you at 2:47 a.m. eating shredded cheese from the bag like a "
+    "raccoon in the fridge light, so at 7:00 I kept my beep to myself — "
     "one of us had to make a healthy choice."
 )
 
